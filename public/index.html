@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Conga</title>
+<script src="/socket.io/socket.io.js"></script>
+<style>
+body{background:green;color:white;text-align:center;font-family:Arial}
+.carta{background:white;color:black;padding:10px;margin:5px;display:inline-block;border-radius:8px}
+button{padding:10px;margin:10px;font-size:18px}
+</style>
+</head>
+<body>
+
+<h1>CONGA ONLINE</h1>
+
+<button onclick="agregarCarta()">Agregar carta</button>
+
+<div id="mesa"></div>
+
+<script src="game.js"></script>
+</body>
+</html>
